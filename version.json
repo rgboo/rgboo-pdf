@@ -1,0 +1,7 @@
+{
+  "name": "RGBOO PDF",
+  "version": "v0.17.2",
+  "platform": "Windows Setup",
+  "asset": "RGBOO-PDF-Setup.exe",
+  "sha256": "3c42208df2e1c9b80ad3eeb4b253da25b5531aea24f15a075e8685faf9bece60"
+}
